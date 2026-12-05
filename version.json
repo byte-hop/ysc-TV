@@ -1,0 +1,16 @@
+{
+  "name": "v7.9.59",
+  "versionName": "7.9.59",
+  "code": 735,
+  "channel": "stable",
+  "size": 143814648,
+  "sha256": "4acdf0835029c2696320a6af592d6245d5605fe2e383ae3ebe4292c405807305",
+  "desc": "影视窗 TV 版更新",
+  "notes": "更新检测改为 GitHub Release：\n- 新增版本清单镜像回退（raw.githubusercontent → jsDelivr）\n- 修复上一版遗留的更新源指向",
+  "apk": "app-release-arm64-v8a.apk",
+  "downloads": {
+    "github": {
+      "url": "https://github.com/byte-hop/ysc-TV/releases/latest/download/app-release-arm64-v8a.apk"
+    }
+  }
+}
